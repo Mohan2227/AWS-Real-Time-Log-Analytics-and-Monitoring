@@ -6,32 +6,8 @@ An event-driven log analytics and monitoring project built on AWS. It collects a
 
 ## Architecture
 
-```text
-Application
-    |
-    v
-Amazon CloudWatch Logs
-    |
-    | Subscription Filter
-    v
-AWS Lambda (LogProcessorFunction)
-    |                         |
-    | Structured JSONL        | If ERROR is detected
-    v                         v
-Amazon S3                 Amazon SNS
-(processed-jsonl/)        (Email alert)
-    |
-    v
-AWS Glue Crawler
-    |
-    v
-AWS Glue Data Catalog
-    |
-    v
-Amazon Athena
-    |
-    v
-Metabase Dashboard (local Docker)
+<img width="1825" height="680" alt="AWS Real-Time Log Analytics   Monitoring Platform" src="https://github.com/user-attachments/assets/34946628-c59b-4607-a63c-0a918e9ae09a" />
+
 ```
 
 ## AWS Services and Tools
