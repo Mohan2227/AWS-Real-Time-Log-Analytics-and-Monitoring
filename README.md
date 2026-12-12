@@ -195,6 +195,24 @@ This project uses managed AWS services that may incur charges depending on usage
 - Metabase dashboard creation
 - Docker basics
 
+
+## Dashboard Screenshots
+
+### Complete Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### KPI Overview
+![KPI Overview](screenshots/kpi-overview.png)
+
+### Log Message Distribution
+![Log Message Distribution](screenshots/log-message-distribution.png)
+
+### INFO vs ERROR Distribution
+![INFO vs ERROR](screenshots/log-distribution.png)
+
+### Logs Over Time
+![Logs Over Time](screenshots/logs-over-time.png)
+
 ## Future Improvements
 
 - Add structured application log levels and richer metadata.
